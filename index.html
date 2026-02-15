@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Evolution Consulting | Changing for the better</title>
+    <meta name="description" content="Professional consulting services for personal and business growth">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#034868',
+                        secondary: '#7180ac',
+                        accent: '#e49273',
+                        neutral: '#a37a74',
+                        light: '#9fb0c4'
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="font-sans antialiased bg-white">
+    <!-- Header Component -->
+    <script src="components/header.js"></script>
+    <custom-header></custom-header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-light to-white py-20 md:py-32">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <div class="w-48 h-auto mx-auto mb-8 flex items-center justify-center">
+                    <img src="Logo.JPG" alt="Next Evolution Consulting" class="w-full h-auto object-contain">
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-primary mb-4">Next Evolution Consulting</h1>
+                <h2 class="text-xl md:text-2xl text-secondary mb-8">Changing for the better</h2>
+                <p class="text-neutral-600 mb-10 max-w-2xl mx-auto text-lg">
+                    Transformative consulting services designed to elevate your personal and professional life to the next level.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#booking" class="bg-accent hover:bg-opacity-90 text-white font-semibold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-md">
+                        Schedule a Call
+                    </a>
+                    <a href="#services" class="border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold py-3 px-8 rounded-full transition-all duration-300">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="Logo.JPG" alt="Next Evolution Consulting Logo" class="rounded-2xl shadow-xl w-full h-auto object-contain bg-white">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-primary mb-6">About Next Evolution Consulting</h2>
+                    <p class="text-neutral-600 mb-6 text-lg">
+                        Our mission statement here at Next Evolution Consulting is to effectively help people reach their goals by overcoming the obstacles of age, gender, or economic status through belief, encouragement, and education.
+                    </p>
+                    <p class="text-neutral-600 mb-6 text-lg">
+                        We are a Personal & Professional Development consultancy dedicated to increasing the effectiveness and performance of individuals, leaders, and their organizations. Through the strategic integration of experience, research, and technology, Next Evolution Consulting brings efficient personal and professional development to today’s connected leaders.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="flex items-center justify-center h-6 w-6 rounded-full bg-accent text-white">
+                                    <i data-feather="check"></i>
+                                </div>
+                            </div>
+                            <p class="ml-3 text-neutral-600">
+                                Mission: Effectively help people reach their goals through belief, encouragement, and education.
+                            </p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <div class="flex items-center justify-center h-6 w-6 rounded-full bg-accent text-white">
+                                    <i data-feather="check"></i>
+                                </div>
+                            </div>
+                            <p class="ml-3 text-neutral-600">
+                                Philosophy: Increasing effectiveness and performance through experience, research, and technology.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-4">Our Services</h2>
+                <p class="text-neutral-600 max-w-2xl mx-auto">
+                    Tailored consulting solutions designed to meet your unique needs and goals.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white mb-4">
+                            <i data-feather="user"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Personal Development</h3>
+                        <p class="text-neutral-600">
+                            Unlock your potential with personalized growth strategies and accountability frameworks.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white mb-4">
+                            <i data-feather="briefcase"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Business Coaching</h3>
+                        <p class="text-neutral-600">
+                            Scale your business with proven methodologies and strategic planning.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white mb-4">
+                            <i data-feather="award"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Leadership Consulting</h3>
+                        <p class="text-neutral-600">
+                            Develop the skills and mindset to lead with confidence and impact.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white mb-4">
+                            <i data-feather="compass"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Life Strategy</h3>
+                        <p class="text-neutral-600">
+                            Create a roadmap for achieving your personal and professional aspirations.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white mb-4">
+                            <i data-feather="trending-up"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Growth Planning</h3>
+                        <p class="text-neutral-600">
+                            Systematic approaches to sustainable personal and organizational growth.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                    <div class="p-8">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-primary text-white mb-4">
+                            <i data-feather="edit"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-primary mb-2">Custom Consulting</h3>
+                        <p class="text-neutral-600">
+                            Bespoke solutions tailored to your specific challenges and objectives.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-6">Book Your Free Consultation</h2>
+                <p class="text-light mb-10 text-lg">
+                    Ready to take the first step toward transformation? Schedule a no-obligation discovery call to discuss your goals and how we can help.
+                </p>
+                <div class="bg-white rounded-xl shadow-xl p-8">
+                    <!-- Calendly inline widget begin -->
+                    <div class="calendly-inline-widget" data-url="https://calendly.com/terra-necinspires/new-meeting" style="min-width:320px;height:630px;"></div>
+                    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+                    <!-- Calendly inline widget end -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gradient-to-br from-gray-50 to-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Client Success Stories</h2>
+                <div class="h-1 w-20 bg-accent mx-auto rounded-full mb-6"></div>
+                <p class="text-neutral-600 max-w-2xl mx-auto text-lg">
+                    Hear what our clients say about their transformation journey with Next Evolution Consulting.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 relative border-t-4 border-accent">
+                    <div class="absolute top-4 right-6 text-6xl text-gray-100 font-serif leading-none select-none">"</div>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-neutral-600 italic mb-6 relative z-10 text-lg">
+                        "Great compassion, honest direction, they really help you face your fears. Great source of encouragement."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <div class="h-12 w-12 rounded-full bg-primary flex items-center justify-center text-white font-bold text-xl shadow-md overflow-hidden">
+                                <img src="http://static.photos/people/64x64/1" alt="Bevy, client" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-lg font-bold text-primary">Bevy</h4>
+                            <p class="text-secondary text-xs font-semibold uppercase tracking-wider">Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 relative border-t-4 border-accent">
+                    <div class="absolute top-4 right-6 text-6xl text-gray-100 font-serif leading-none select-none">"</div>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-neutral-600 italic mb-6 relative z-10 text-lg">
+                        "With experience and knowledge, the advice offered can be amazing, and then you add common sense and you have a source you can count on for help."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                             <div class="h-12 w-12 rounded-full bg-primary flex items-center justify-center text-white font-bold text-xl shadow-md overflow-hidden">
+                                <img src="http://static.photos/people/64x64/2" alt="Valeri, client" class="w-full h-full object-cover">
+                             </div>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-lg font-bold text-primary">Valeri</h4>
+                            <p class="text-secondary text-xs font-semibold uppercase tracking-wider">Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 relative border-t-4 border-accent">
+                    <div class="absolute top-4 right-6 text-6xl text-gray-100 font-serif leading-none select-none">"</div>
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                        <i data-feather="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-neutral-600 italic mb-6 relative z-10 text-lg">
+                        "They motivate, encourage, and guide you every step of the way."
+                    </p>
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                             <div class="h-12 w-12 rounded-full bg-primary flex items-center justify-center text-white font-bold text-xl shadow-md overflow-hidden">
+                                <img src="http://static.photos/people/64x64/3" alt="Sasha, client" class="w-full h-full object-cover">
+                             </div>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-lg font-bold text-primary">Sasha</h4>
+                            <p class="text-secondary text-xs font-semibold uppercase tracking-wider">Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-4">Latest Insights</h2>
+                <p class="text-neutral-600 max-w-2xl mx-auto">
+                    Explore our blog for valuable resources on personal and professional growth.
+                </p>
+            </div>
+            <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog posts will be loaded here dynamically -->
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white font-semibold py-3 px-8 rounded-full transition-all duration-300">
+                    View All Articles
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl font-bold text-primary mb-4">Trusted By Leaders From</h2>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                <div class="w-40 h-20 flex flex-col items-center justify-center text-center">
+                    <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center mb-2 shadow-sm">
+                        <i data-feather="shield" class="w-5 h-5 text-primary"></i>
+                    </div>
+                    <span class="text-base font-semibold text-primary">Public Service</span>
+                    <span class="text-xs text-neutral-500 tracking-wide uppercase">Agencies & Programs</span>
+                </div>
+                <div class="w-40 h-20 flex flex-col items-center justify-center text-center">
+                    <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center mb-2 shadow-sm">
+                        <i data-feather="heart" class="w-5 h-5 text-primary"></i>
+                    </div>
+                    <span class="text-base font-semibold text-primary">Nonprofit</span>
+                    <span class="text-xs text-neutral-500 tracking-wide uppercase">Community Organizations</span>
+                </div>
+                <div class="w-40 h-20 flex flex-col items-center justify-center text-center">
+                    <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center mb-2 shadow-sm">
+                        <i data-feather="users" class="w-5 h-5 text-primary"></i>
+                    </div>
+                    <span class="text-base font-semibold text-primary">Faith-Based</span>
+                    <span class="text-xs text-neutral-500 tracking-wide uppercase">Ministries & Networks</span>
+                </div>
+                <div class="w-40 h-20 flex flex-col items-center justify-center text-center">
+                    <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center mb-2 shadow-sm">
+                        <i data-feather="briefcase" class="w-5 h-5 text-primary"></i>
+                    </div>
+                    <span class="text-base font-semibold text-primary">Founder-Led</span>
+                    <span class="text-xs text-neutral-500 tracking-wide uppercase">Small Businesses</span>
+                </div>
+                <div class="w-40 h-20 flex flex-col items-center justify-center text-center">
+                    <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center mb-2 shadow-sm">
+                        <i data-feather="book-open" class="w-5 h-5 text-primary"></i>
+                    </div>
+                    <span class="text-base font-semibold text-primary">Education</span>
+                    <span class="text-xs text-neutral-500 tracking-wide uppercase">Schools & Programs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-primary mb-4">Get In Touch</h2>
+                    <p class="text-neutral-600 max-w-2xl mx-auto">
+                        Have questions or ready to start your transformation journey? Reach out to us.
+                    </p>
+                </div>
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden">
+                    <div class="md:flex">
+                        <div class="hidden md:flex md:w-1/2 items-center justify-center p-8 md:p-12 bg-white">
+                            <div class="w-40 h-auto">
+                                <img src="Logo.JPG" alt="Next Evolution Consulting" class="w-full h-auto object-contain">
+                            </div>
+                        </div>
+                        <div class="md:w-1/2 bg-primary text-white p-8 md:p-12 flex flex-col justify-center">
+                            <h3 class="text-xl font-semibold mb-6">Contact Information</h3>
+                            <div class="space-y-6">
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0">
+                                        <i data-feather="mail" class="h-5 w-5"></i>
+                                    </div>
+                                    <p class="ml-3">terra@nextevolutionconsulting.com</p>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0">
+                                        <i data-feather="phone" class="h-5 w-5"></i>
+                                    </div>
+                                    <p class="ml-3">(555) 123-4567</p>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0">
+                                        <i data-feather="map-pin" class="h-5 w-5"></i>
+                                    </div>
+                                    <p class="ml-3">123 Consulting Ave, Suite 100<br>San Francisco, CA 94107</p>
+                                </div>
+                            </div>
+                            <div class="mt-8">
+                                <h4 class="text-lg font-medium mb-4">Follow Us</h4>
+                                <div class="flex space-x-4">
+                                    <a href="https://www.facebook.com/NECinspires" class="text-white hover:text-light transition-colors duration-300">
+                                        <i data-feather="facebook" class="h-6 w-6"></i>
+                                    </a>
+                                    <a href="https://instagram.com/NECinspires" class="text-white hover:text-light transition-colors duration-300">
+                                        <i data-feather="instagram" class="h-6 w-6"></i>
+                                    </a>
+                                    <a href="https://tiktok.com/@NECinspires" class="text-white hover:text-light transition-colors duration-300">
+                                        <i data-feather="youtube" class="h-6 w-6"></i>
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/terra-nextevolution" class="text-white hover:text-light transition-colors duration-300">
+                                        <i data-feather="linkedin" class="h-6 w-6"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="legal-modals-root">
+        <div id="privacy-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center px-4 z-50 hidden">
+            <div class="bg-white rounded-xl max-w-lg w-full p-6 shadow-2xl">
+                <h2 class="text-xl font-bold text-primary mb-4">Privacy Policy</h2>
+                <div class="text-sm text-neutral-700 space-y-3">
+                    <p>
+                        Next Evolution Consulting respects your privacy. We do not collect personal
+                        information directly through this site. If you choose to contact us by email,
+                        social media, or our booking calendar, your information is handled according to
+                        the policies of those platforms.
+                    </p>
+                    <p>
+                        Any details you share with us are used only to respond to your inquiries,
+                        schedule services, or deliver resources you request. We do not sell or share
+                        your information with third parties for marketing.
+                    </p>
+                </div>
+                <div class="mt-6 flex justify-end">
+                    <button class="legal-close-btn bg-primary text-white px-4 py-2 rounded-md text-sm font-semibold hover:bg-opacity-90 transition" data-close="privacy-modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="terms-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center px-4 z-50 hidden">
+            <div class="bg-white rounded-xl max-w-lg w-full p-6 shadow-2xl">
+                <h2 class="text-xl font-bold text-primary mb-4">Terms of Service</h2>
+                <div class="text-sm text-neutral-700 space-y-3">
+                    <p>
+                        This website is provided for informational purposes only. Engaging with
+                        Next Evolution Consulting through email, social media, or scheduled sessions
+                        does not create a legal or clinical relationship outside of a written
+                        agreement for services.
+                    </p>
+                    <p>
+                        We aim to keep information accurate and up to date, but content on this site
+                        may change without notice and is not a guarantee of specific results.
+                    </p>
+                </div>
+                <div class="mt-6 flex justify-end">
+                    <button class="legal-close-btn bg-primary text-white px-4 py-2 rounded-md text-sm font-semibold hover:bg-opacity-90 transition" data-close="terms-modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="cookie-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center px-4 z-50 hidden">
+            <div class="bg-white rounded-xl max-w-lg w-full p-6 shadow-2xl">
+                <h2 class="text-xl font-bold text-primary mb-4">Cookie Policy</h2>
+                <div class="text-sm text-neutral-700 space-y-3">
+                    <p>
+                        This site may use basic cookies and third-party tools (such as scheduling or
+                        embedded content) to improve performance and understand general usage.
+                    </p>
+                    <p>
+                        You can control cookies through your browser settings. By continuing to use
+                        this site, you agree to this limited use of cookies.
+                    </p>
+                </div>
+                <div class="mt-6 flex justify-end">
+                    <button class="legal-close-btn bg-primary text-white px-4 py-2 rounded-md text-sm font-semibold hover:bg-opacity-90 transition" data-close="cookie-modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Component -->
+    <script src="components/footer.js"></script>
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
