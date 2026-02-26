@@ -187,23 +187,23 @@ class CustomFooter extends HTMLElement {
                     <div>
                         <h3 class="footer-heading">Quick Links</h3>
                         <div class="footer-links">
-                            <a href="#about" class="footer-link">About Us</a>
-                            <a href="#services" class="footer-link">Services</a>
-                            <a href="#testimonials" class="footer-link">Testimonials</a>
-                            <a href="#blog" class="footer-link">Blog</a>
-                            <a href="#contact" class="footer-link">Contact</a>
-                            <a href="https://www.chopsmethod.com" class="footer-link" target="_blank">The Chops Method</a>
+                            <a href="#about" class="footer-link">About Terra</a>
+                            <a href="#chops" class="footer-link">The CHOPS® Method</a>
+                            <a href="#services" class="footer-link">Our Services</a>
+                            <a href="#testimonials" class="footer-link">Client Success</a>
+                            <a href="#blog" class="footer-link">Latest Insights</a>
+                            <a href="https://chopsmethod.com" class="footer-link" target="_blank">CHOPS Method Assessment</a>
                         </div>
                     </div>
                     
                     <div>
-                        <h3 class="footer-heading">Services</h3>
+                        <h3 class="footer-heading">Work With Us</h3>
                         <div class="footer-links">
-                            <a href="#" class="footer-link">Personal Development</a>
-                            <a href="#" class="footer-link">Business Coaching</a>
-                            <a href="#" class="footer-link">Leadership Consulting</a>
-                            <a href="#" class="footer-link">Life Strategy</a>
-                            <a href="#" class="footer-link">Growth Planning</a>
+                            <a href="#services" class="footer-link">1-on-1 Coaching</a>
+                            <a href="#services" class="footer-link">Group Masterminds</a>
+                            <a href="#services" class="footer-link">Organizational Consulting</a>
+                            <a href="#contact" class="footer-link">Speaking & Workshops</a>
+                            <a href="#contact" class="footer-link">Resources</a>
                         </div>
                     </div>
                     

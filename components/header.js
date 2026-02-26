@@ -137,11 +137,12 @@ class CustomHeader extends HTMLElement {
                     
                     <div class="nav-links">
                         <a href="#about" class="nav-link">About</a>
+                        <a href="#chops" class="nav-link">CHOPS® Method</a>
                         <a href="#services" class="nav-link">Services</a>
                         <a href="#testimonials" class="nav-link">Testimonials</a>
                         <a href="#blog" class="nav-link">Blog</a>
                         <a href="#contact" class="nav-link">Contact</a>
-                        <a href="#booking" class="cta-button">Schedule Call</a>
+                        <a href="#booking" class="cta-button">Book a Call</a>
                     </div>
                     
                     <button class="mobile-menu-button" id="mobileMenuButton">
@@ -152,11 +153,12 @@ class CustomHeader extends HTMLElement {
                 <div class="mobile-menu" id="mobileMenu">
                     <div class="mobile-nav-links">
                         <a href="#about" class="nav-link">About</a>
+                        <a href="#chops" class="nav-link">CHOPS® Method</a>
                         <a href="#services" class="nav-link">Services</a>
                         <a href="#testimonials" class="nav-link">Testimonials</a>
                         <a href="#blog" class="nav-link">Blog</a>
                         <a href="#contact" class="nav-link">Contact</a>
-                        <a href="#booking" class="cta-button">Schedule Call</a>
+                        <a href="#booking" class="cta-button">Book a Call</a>
                     </div>
                 </div>
             </div>

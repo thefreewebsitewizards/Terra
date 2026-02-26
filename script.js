@@ -98,4 +98,43 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
+
+    // Testimonial Slider
+    const slider = document.getElementById('testimonial-slider');
+    const prevBtn = document.getElementById('prev-testimonial');
+    const nextBtn = document.getElementById('next-testimonial');
+    
+    if (slider && prevBtn && nextBtn) {
+        let currentIndex = 0;
+        const totalSlides = slider.children.length;
+        
+        const updateSlider = () => {
+            slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+        };
+        
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            updateSlider();
+        });
+        
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        });
+
+        // Auto slide
+        let interval = setInterval(() => {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            updateSlider();
+        }, 8000);
+
+        // Pause on hover
+        slider.parentElement.addEventListener('mouseenter', () => clearInterval(interval));
+        slider.parentElement.addEventListener('mouseleave', () => {
+            interval = setInterval(() => {
+                currentIndex = (currentIndex + 1) % totalSlides;
+                updateSlider();
+            }, 8000);
+        });
+    }
 });

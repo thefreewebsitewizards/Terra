@@ -1,8 +1,29 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
 
 body {
     font-family: 'Inter', sans-serif;
     scroll-behavior: smooth;
+    color: #333;
+}
+
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Section Spacing */
+section {
+    position: relative;
+}
+
+/* Custom background patterns */
+.bg-dots {
+    background-image: radial-gradient(#e49273 0.5px, transparent 0.5px);
+    background-size: 20px 20px;
+}
+
+/* Navigation enhancement */
+.nav-link {
+    font-family: 'Inter', sans-serif !important;
 }
 
 /* Animation classes */
